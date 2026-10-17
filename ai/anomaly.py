@@ -30,6 +30,8 @@ import numpy as np
 import pandas as pd
 from sklearn.ensemble import IsolationForest
 
+import utils.transport
+import utils.session
 REQUIRED_COLUMNS = ["timestamp", "site_id", "irradiance_wm2", "ambient_temp_c", "energy_kwh"]
 
 # --- model parameters (documented in README) --------------------------------------------------
